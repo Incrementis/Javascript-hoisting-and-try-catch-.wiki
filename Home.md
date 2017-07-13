@@ -39,10 +39,10 @@ The user interaction part should look like the content as seen below by starting
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-/blob/master/wiki_images/Figure1.JPG)
 
 The program works as follows:
-1. A random number between 10 and 1000 is generated.
-2. The User can guess with the help of two options in what interval the number lies.
-3. The result of guessing will be updated. 
-4. If wanted a new random number can be generated.
-5. The failed guessings will be counted within a catch block, but should fail to do so.
+1. A **random number** between 10 and 1000 is generated.
+2. The User can guess with the help of two options in what **interval** the number lies.
+3. The **result** of guessing will be updated. 
+4. If wanted a **new random number** can be generated.
+5. The **failed guessings** will be counted within a catch block, but should fail to do so.
 
 To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
