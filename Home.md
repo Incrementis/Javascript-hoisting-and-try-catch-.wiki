@@ -1,5 +1,9 @@
 # Welcome to the Javascript-hoisting-and-try-catch- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Variable [hoisting](https://www.w3schools.com/js/js_hoisting.asp) in Javascript describes the usage of variables within a scope. Javascript´s variables are _function-scoped_ rather _than block-scoped_.
 
 One exception regarding to block scoping is _**try...catch**_:
