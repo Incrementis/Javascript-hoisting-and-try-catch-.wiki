@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-/wiki)
 ***
 
 Variable [hoisting](https://www.w3schools.com/js/js_hoisting.asp) in Javascript describes the usage of variables within a scope. Javascript´s variables are _function-scoped_ rather _than block-scoped_.
